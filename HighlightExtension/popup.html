@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highlight Saver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Login -->
+    <div id="loginContainer">
+
+        <h2>Login</h2>
+
+        <input
+                type="email"
+                id="email"
+                placeholder="Enter Email">
+
+        <input
+                type="password"
+                id="password"
+                placeholder="Enter Password">
+
+        <p>
+            <a href="#" id="showForgotPassword">
+                Forgot Password?
+            </a>
+        </p>
+
+        <button id="loginBtn">
+            Login
+        </button>
+
+        <p id="loginMessage"></p>
+
+        <p>
+            Don't have an account?
+            <a href="#" id="showRegister">
+                Register
+            </a>
+        </p>
+
+    </div>
+
+    <!-- Register -->
+    <div id="registerContainer" style="display:none;">
+
+        <h2>Register</h2>
+
+        <input
+                type="text"
+                id="registerName"
+                placeholder="Enter Name">
+
+        <input
+                type="email"
+                id="registerEmail"
+                placeholder="Enter Email">
+
+        <input
+                type="password"
+                id="registerPassword"
+                placeholder="Enter Password">
+
+        <button id="registerBtn">
+            Register
+        </button>
+
+        <p id="registerMessage"></p>
+
+        <p>
+            Already have an account?
+            <a href="#" id="showLogin">
+                Login
+            </a>
+        </p>
+
+    </div>
+
+    <!-- Forgot Password -->
+    <div id="forgotPasswordContainer" style="display:none;">
+
+        <h2>Forgot Password</h2>
+
+        <input
+                type="email"
+                id="forgotEmail"
+                placeholder="Enter your Email">
+
+        <button id="sendResetLinkBtn">
+            Send Reset Link
+        </button>
+
+        <p id="forgotMessage"></p>
+
+        <p>
+            Remember your password?
+            <a href="#" id="backToLogin">
+                Login
+            </a>
+        </p>
+
+    </div>
+
+    <!-- Highlight Saver -->
+    <div id="highlightContainer" style="display:none;">
+
+        <h2>Highlight Saver</h2>
+
+        <textarea
+                id="selectedText"
+                rows="6"
+                readonly
+                placeholder="Selected text will appear here...">
+        </textarea>
+
+        <br><br>
+
+        <button id="saveBtn">
+            Save Highlight
+        </button>
+
+        <button id="viewBtn">
+            View Saved Highlights
+        </button>
+
+        <br><br>
+        <button id="exportPdfBtn">
+        Export PDF
+    </button>
+
+    <button id="exportWordBtn">
+        Export Word
+    </button>
+
+    <br><br>
+
+        <div id="highlightsList"></div>
+
+        <br>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

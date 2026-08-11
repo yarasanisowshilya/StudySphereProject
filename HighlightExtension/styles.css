@@ -1,0 +1,52 @@
+body{
+    width:300px;
+    padding:15px;
+    font-family:Arial,sans-serif;
+}
+
+input,
+textarea{
+    width:100%;
+    margin-top:10px;
+    padding:8px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    cursor:pointer;
+}
+
+textarea{
+    height:120px;
+}
+
+#loginMessage{
+    color:red;
+    font-size:14px;
+}
+#highlightsList{
+    margin-top:15px;
+    max-height:250px;
+    overflow-y:auto;
+}
+
+.highlight-card{
+    border:1px solid #ccc;
+    padding:8px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.highlight-card p{
+    margin:5px 0;
+    font-size:13px;
+}
+
+.highlight-card a{
+    font-size:12px;
+    color:blue;
+    text-decoration:none;
+}
